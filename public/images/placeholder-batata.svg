@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#18181b" />
+      <stop offset="100%" stop-color="#09090b" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#cardBg)" />
+  <circle cx="300" cy="175" r="72" fill="#dc2626" fill-opacity="0.16" />
+  <rect x="270" y="128" width="11" height="52" rx="4" transform="rotate(-10 275 154)" fill="#fbbf24"/>
+  <rect x="286" y="120" width="11" height="58" rx="4" transform="rotate(-3 291 149)" fill="#f59e0b"/>
+  <rect x="303" y="120" width="11" height="58" rx="4" transform="rotate(4 308 149)" fill="#fbbf24"/>
+  <rect x="319" y="128" width="11" height="52" rx="4" transform="rotate(11 324 154)" fill="#f59e0b"/>
+  <path d="M258 168h84l-10 56a10 10 0 0 1-10 8h-44a10 10 0 0 1-10-8l-10-56z" fill="#dc2626"/>
+  <circle cx="300" cy="198" r="12" fill="#facc15"/>
+  <text x="300" y="285" text-anchor="middle" fill="#ef4444" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" letter-spacing="1">DOIS IRMÃOS • BATATA FRITA</text>
+</svg>

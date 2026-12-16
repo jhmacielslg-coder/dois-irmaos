@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#1f2937" />
+    </linearGradient>
+    <linearGradient id="bun" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#d97706" />
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="58" fill="url(#bg)" stroke="#dc2626" stroke-width="4" />
+  <path d="M32 52c0-14 12.5-24 28-24s28 10 28 24H32z" fill="url(#bun)"/>
+  <circle cx="48" cy="40" r="2.2" fill="#fef3c7"/>
+  <circle cx="60" cy="36" r="2.2" fill="#fef3c7"/>
+  <circle cx="72" cy="41" r="2.2" fill="#fef3c7"/>
+  <path d="M29 55h62a3 3 0 0 1 0 6H29a3 3 0 0 1 0-6z" fill="#22c55e"/>
+  <rect x="28" y="62" width="64" height="9" rx="4.5" fill="#78350f"/>
+  <polygon points="34,62 46,69 58,62 70,69 84,62" fill="#facc15"/>
+  <path d="M33 74h54v4c0 6.6-5.4 11-12 11H45c-6.6 0-12-4.4-12-11v-4z" fill="url(#bun)"/>
+</svg>

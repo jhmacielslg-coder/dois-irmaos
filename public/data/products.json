@@ -1,0 +1,382 @@
+{
+  "config": {
+    "storeSlug": "dois_irmaos",
+    "storeName": "Dois Irmãos",
+    "storeTagline": "Burguers e Batata",
+    "description": "Burguers artesanais, industriais e batatas fritas caprichadas. Peça agora pelo nosso cardápio digital!",
+    "orderEmoji": "🍔",
+    "logo": "./images/logo.webp",
+    "address": "Delivery & Retirada",
+    "pickupAddress": "Consulte endereço no WhatsApp (61) 99965-4691",
+    "whatsapp": "5561999654691",
+    "whatsappDisplay": "(61) 99965-4691",
+    "deliveryFee": 5.0,
+    "deliveryTime": "35–50 min",
+    "pixKey": "61996505248",
+    "pixName": "Maycon Junior Pereira Sales",
+    "primaryColor": "#dc2626",
+    "instagram": "https://www.instagram.com/dois_irmaos.2/",
+    "facebook": "#"
+  },
+  "heroSlides": [
+    {
+      "id": 1,
+      "badge": "",
+      "title": "X-Duplo Artesanal 130g",
+      "subtitle": "",
+      "ctaText": "Pedir Agora • R$ 28,00",
+      "actionType": "product",
+      "actionTarget": 3,
+      "desktopImage": "/images/hero-1.webp",
+      "mobileImage": "/images/hero-1.webp",
+      "ctaOnly": true
+    },
+    {
+      "id": 2,
+      "badge": "",
+      "title": "Se o pedido atrasar, é porque o queijo ainda está derretendo.",
+      "subtitle": "",
+      "ctaText": "Ver X-Burguers",
+      "actionType": "category",
+      "actionTarget": "industriais",
+      "desktopImage": "/images/hero-2.webp",
+      "mobileImage": "/images/hero-2.webp",
+      "ctaOnly": true
+    },
+    {
+      "id": 3,
+      "badge": "",
+      "title": "A melhor batata que você vai comer na sua vida.",
+      "subtitle": "",
+      "ctaText": "Ver Batatas",
+      "actionType": "category",
+      "actionTarget": "batatas",
+      "desktopImage": "/images/hero-3.webp",
+      "mobileImage": "/images/hero-3.webp",
+      "ctaOnly": true
+    }
+  ],
+  "categories": [
+    {
+      "id": "artesanais",
+      "name": "Burguers Artesanais",
+      "icon": "🍔"
+    },
+    {
+      "id": "industriais",
+      "name": "X-Burguer Industrial",
+      "icon": "🔥"
+    },
+    {
+      "id": "batatas",
+      "name": "Batata Frita",
+      "icon": "🍟"
+    },
+    {
+      "id": "bebidas",
+      "name": "Bebidas",
+      "icon": "🥤"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "X-Bacon Artesanal",
+      "category": "artesanais",
+      "description": "Pão, Cheddar, Bacon, Mussarela, 1 Hambúrguer de 130g e Maionese Especial.",
+      "price": 25.0,
+      "image": "/images/x-bacon-artesanal.webp",
+      "badge": "",
+      "addons": [
+        { "name": "Hambúrguer 130g", "price": 10.0 },
+        { "name": "Hambúrguer 56g", "price": 6.0 },
+        { "name": "Bacon", "price": 5.0 },
+        { "name": "Calabresa", "price": 5.0 },
+        { "name": "Cheddar", "price": 3.0 },
+        { "name": "Ovo", "price": 3.0 },
+        { "name": "Mussarela", "price": 5.0 },
+        { "name": "Cebola Roxa", "price": 3.0 }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "X-Salada Artesanal",
+      "category": "artesanais",
+      "description": "Pão, Cheddar, Mussarela, Alface, 1 Hambúrguer 130g e Maionese Especial.",
+      "price": 20.0,
+      "image": "/images/x-salada-artesanal.webp",
+      "badge": "",
+      "addons": [
+        { "name": "Hambúrguer 130g", "price": 10.0 },
+        { "name": "Hambúrguer 56g", "price": 6.0 },
+        { "name": "Bacon", "price": 5.0 },
+        { "name": "Calabresa", "price": 5.0 },
+        { "name": "Cheddar", "price": 3.0 },
+        { "name": "Ovo", "price": 3.0 },
+        { "name": "Mussarela", "price": 5.0 },
+        { "name": "Cebola Roxa", "price": 3.0 }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "X-Duplo Artesanal",
+      "category": "artesanais",
+      "description": "Pão, Cheddar, Bacon, Mussarela, 2 Hambúrgueres de 130g e Maionese Especial.",
+      "price": 28.0,
+      "image": "/images/x-duplo-artesanal.webp",
+      "badge": "",
+      "addons": [
+        { "name": "Hambúrguer 130g", "price": 10.0 },
+        { "name": "Hambúrguer 56g", "price": 6.0 },
+        { "name": "Bacon", "price": 5.0 },
+        { "name": "Calabresa", "price": 5.0 },
+        { "name": "Cheddar", "price": 3.0 },
+        { "name": "Ovo", "price": 3.0 },
+        { "name": "Mussarela", "price": 5.0 },
+        { "name": "Cebola Roxa", "price": 3.0 }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "X-Trio Artesanal",
+      "category": "artesanais",
+      "description": "Pão, 3 Hambúrgueres de 130g, Queijo Cheddar e Maionese Especial.",
+      "price": 33.0,
+      "image": "/images/x-trio-artesanal.webp",
+      "badge": "",
+      "addons": [
+        { "name": "Hambúrguer 130g", "price": 10.0 },
+        { "name": "Hambúrguer 56g", "price": 6.0 },
+        { "name": "Bacon", "price": 5.0 },
+        { "name": "Calabresa", "price": 5.0 },
+        { "name": "Cheddar", "price": 3.0 },
+        { "name": "Ovo", "price": 3.0 },
+        { "name": "Mussarela", "price": 5.0 },
+        { "name": "Cebola Roxa", "price": 3.0 }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "X-Salada",
+      "category": "industriais",
+      "description": "Pão, Hambúrguer, Mussarela, Presunto, Ovo, Alface e Tomate.",
+      "price": 18.0,
+      "image": "/images/x-salada.webp",
+      "badge": "",
+      "addons": [
+        { "name": "Hambúrguer 130g", "price": 10.0 },
+        { "name": "Hambúrguer 56g", "price": 6.0 },
+        { "name": "Bacon", "price": 5.0 },
+        { "name": "Calabresa", "price": 5.0 },
+        { "name": "Cheddar", "price": 3.0 },
+        { "name": "Ovo", "price": 3.0 },
+        { "name": "Mussarela", "price": 5.0 },
+        { "name": "Cebola Roxa", "price": 3.0 }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "X-Bacon Barbecue",
+      "category": "industriais",
+      "description": "Pão, Hambúrguer, Mussarela, Presunto, Bacon, Barbecue, Catupiry, Cheddar, Alface e Tomate.",
+      "price": 23.0,
+      "image": "/images/x-bacon-barbecue.webp",
+      "badge": "",
+      "addons": [
+        { "name": "Hambúrguer 130g", "price": 10.0 },
+        { "name": "Hambúrguer 56g", "price": 6.0 },
+        { "name": "Bacon", "price": 5.0 },
+        { "name": "Calabresa", "price": 5.0 },
+        { "name": "Cheddar", "price": 3.0 },
+        { "name": "Ovo", "price": 3.0 },
+        { "name": "Mussarela", "price": 5.0 },
+        { "name": "Cebola Roxa", "price": 3.0 }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "X-Calabresa",
+      "category": "industriais",
+      "description": "Pão, Hambúrguer, Mussarela, Calabresa, Barbecue, Catupiry, Cheddar, Alface e Tomate.",
+      "price": 23.0,
+      "image": "/images/x-calabresa.webp",
+      "badge": "",
+      "addons": [
+        { "name": "Hambúrguer 130g", "price": 10.0 },
+        { "name": "Hambúrguer 56g", "price": 6.0 },
+        { "name": "Bacon", "price": 5.0 },
+        { "name": "Calabresa", "price": 5.0 },
+        { "name": "Cheddar", "price": 3.0 },
+        { "name": "Ovo", "price": 3.0 },
+        { "name": "Mussarela", "price": 5.0 },
+        { "name": "Cebola Roxa", "price": 3.0 }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "X-Búrguer",
+      "category": "industriais",
+      "description": "Pão, Hambúrguer, Mussarela, Presunto, Bacon, Cebola Roxa, Barbecue, Cheddar, Alface e Tomate.",
+      "price": 25.0,
+      "image": "/images/x-burguer.webp",
+      "badge": "",
+      "addons": [
+        { "name": "Hambúrguer 130g", "price": 10.0 },
+        { "name": "Hambúrguer 56g", "price": 6.0 },
+        { "name": "Bacon", "price": 5.0 },
+        { "name": "Calabresa", "price": 5.0 },
+        { "name": "Cheddar", "price": 3.0 },
+        { "name": "Ovo", "price": 3.0 },
+        { "name": "Mussarela", "price": 5.0 },
+        { "name": "Cebola Roxa", "price": 3.0 }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "X-Duplo Barbecue",
+      "category": "industriais",
+      "description": "Pão, 2 Hambúrgueres, Mussarela, Presunto, Bacon, Barbecue, Catupiry, Cheddar, Alface e Tomate.",
+      "price": 25.0,
+      "image": "/images/x-duplo-barbecue.webp",
+      "badge": "",
+      "addons": [
+        { "name": "Hambúrguer 130g", "price": 10.0 },
+        { "name": "Hambúrguer 56g", "price": 6.0 },
+        { "name": "Bacon", "price": 5.0 },
+        { "name": "Calabresa", "price": 5.0 },
+        { "name": "Cheddar", "price": 3.0 },
+        { "name": "Ovo", "price": 3.0 },
+        { "name": "Mussarela", "price": 5.0 },
+        { "name": "Cebola Roxa", "price": 3.0 }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "X-Trio Burguer",
+      "category": "industriais",
+      "description": "Pão, 3 Hambúrgueres, Mussarela, Ovo, Cheddar, Alface e Tomate.",
+      "price": 27.0,
+      "image": "/images/x-trio-burguer.webp",
+      "badge": "",
+      "addons": [
+        { "name": "Hambúrguer 130g", "price": 10.0 },
+        { "name": "Hambúrguer 56g", "price": 6.0 },
+        { "name": "Bacon", "price": 5.0 },
+        { "name": "Calabresa", "price": 5.0 },
+        { "name": "Cheddar", "price": 3.0 },
+        { "name": "Ovo", "price": 3.0 },
+        { "name": "Mussarela", "price": 5.0 },
+        { "name": "Cebola Roxa", "price": 3.0 }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "X-Tudão",
+      "category": "industriais",
+      "description": "Pão, 2 Hambúrgueres, Mussarela, Presunto, Bacon, Ovo, Cebola Roxa, Barbecue, Cheddar, Milho, Catupiry, Alface e Tomate.",
+      "price": 30.0,
+      "image": "/images/x-tudao.webp",
+      "badge": "",
+      "addons": [
+        { "name": "Hambúrguer 130g", "price": 10.0 },
+        { "name": "Hambúrguer 56g", "price": 6.0 },
+        { "name": "Bacon", "price": 5.0 },
+        { "name": "Calabresa", "price": 5.0 },
+        { "name": "Cheddar", "price": 3.0 },
+        { "name": "Ovo", "price": 3.0 },
+        { "name": "Mussarela", "price": 5.0 },
+        { "name": "Cebola Roxa", "price": 3.0 }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Batata Frita Tradicional (Tamanho M)",
+      "category": "batatas",
+      "description": "Batata Frita e Mussarela — Porção Tamanho M.",
+      "price": 20.0,
+      "image": "/images/batata-frita-tradicional-m.webp",
+      "badge": "",
+      "addons": [
+        { "name": "Bacon", "price": 5.0 },
+        { "name": "Calabresa", "price": 5.0 },
+        { "name": "Cheddar", "price": 3.0 },
+        { "name": "Mussarela", "price": 5.0 }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Batata Frita Tradicional (Tamanho G)",
+      "category": "batatas",
+      "description": "Batata Frita e Mussarela — Porção Tamanho G.",
+      "price": 30.0,
+      "image": "/images/batata-frita-tradicional-g.webp",
+      "badge": "",
+      "addons": [
+        { "name": "Bacon", "price": 5.0 },
+        { "name": "Calabresa", "price": 5.0 },
+        { "name": "Cheddar", "price": 3.0 },
+        { "name": "Mussarela", "price": 5.0 }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Batata Frita Recheada (Tamanho M)",
+      "category": "batatas",
+      "description": "Batata Frita, Calabresa, Mussarela, Cheddar e Bacon — Porção Tamanho M.",
+      "price": 30.0,
+      "image": "/images/batata-frita-recheada-m.webp",
+      "badge": "",
+      "addons": [
+        { "name": "Bacon", "price": 5.0 },
+        { "name": "Calabresa", "price": 5.0 },
+        { "name": "Cheddar", "price": 3.0 },
+        { "name": "Mussarela", "price": 5.0 }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Batata Frita Recheada (Tamanho G)",
+      "category": "batatas",
+      "description": "Batata Frita, Calabresa, Mussarela, Cheddar e Bacon — Porção Tamanho G.",
+      "price": 40.0,
+      "image": "/images/batata-frita-recheada-g.webp",
+      "badge": "",
+      "addons": [
+        { "name": "Bacon", "price": 5.0 },
+        { "name": "Calabresa", "price": 5.0 },
+        { "name": "Cheddar", "price": 3.0 },
+        { "name": "Mussarela", "price": 5.0 }
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Coca-Cola Lata",
+      "category": "bebidas",
+      "description": "Refrigerante Coca-Cola lata 350ml bem gelada.",
+      "price": 6.0,
+      "image": "/images/coca-cola-lata.webp",
+      "badge": "",
+      "addons": []
+    },
+    {
+      "id": 17,
+      "name": "Coca-Cola 1,5L",
+      "category": "bebidas",
+      "description": "Refrigerante Coca-Cola garrafa 1,5 litro gelada.",
+      "price": 13.0,
+      "image": "/images/coca-cola-1-5l.webp",
+      "badge": "",
+      "addons": []
+    },
+    {
+      "id": 18,
+      "name": "Guaraná 1,5L",
+      "category": "bebidas",
+      "description": "Refrigerante Guaraná garrafa 1,5 litro gelada.",
+      "price": 13.0,
+      "image": "/images/guarana-1-5l.webp",
+      "badge": "",
+      "addons": []
+    }
+  ]
+}
