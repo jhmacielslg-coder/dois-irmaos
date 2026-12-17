@@ -71,9 +71,9 @@ CREATE TABLE IF NOT EXISTS public.store_settings (
     store_name TEXT DEFAULT 'Dois Irmãos',
     logo_url TEXT,
     address TEXT,
-    whatsapp TEXT DEFAULT '5561999654691',
+    whatsapp TEXT DEFAULT '5561996505248',
     delivery_fee NUMERIC(10, 2) DEFAULT 5.00,
-    delivery_time TEXT DEFAULT '35–50 min',
+    delivery_time TEXT DEFAULT '40–60 min',
     updated_at TIMESTAMPTZ DEFAULT NOW()
 );
 
