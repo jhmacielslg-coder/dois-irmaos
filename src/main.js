@@ -426,6 +426,7 @@ async function init() {
   renderHeroSlides();
   renderCategories();
   renderProducts();
+  loadCustomerInfo();
   setupEventListeners();
   setupHeroSlider();
   setupScrollReveal();
@@ -1239,8 +1240,90 @@ function submitOrder() {
   const url = `https://wa.me/${DATA.config.whatsapp}?text=${encoded}`;
   window.open(url, '_blank');
 
+  saveCustomerInfo();
   resetOrderState();
   openOrderSuccessModal();
+}
+
+const CUSTOMER_FIELD_MAP = [
+  { key: 'name', id: 'checkoutName' },
+  { key: 'address', id: 'checkoutAddress' },
+  { key: 'setor', id: 'checkoutSetor' },
+  { key: 'reference', id: 'checkoutReference' },
+];
+
+function updateClearCustomerBtnVisibility() {
+  const clearBtn = $('#clearCustomerInfoBtn');
+  if (!clearBtn) return;
+  const hasAnyValue = CUSTOMER_FIELD_MAP.some(({ id }) => {
+    const el = $(`#${id}`);
+    return Boolean(el && el.value.trim());
+  });
+  clearBtn.style.display = hasAnyValue ? 'inline-flex' : 'none';
+}
+
+function saveCustomerInfo() {
+  const data = {};
+  let hasAnyValue = false;
+
+  CUSTOMER_FIELD_MAP.forEach(({ key, id }) => {
+    const el = $(`#${id}`);
+    const val = el ? el.value.trim() : '';
+    data[key] = val;
+    if (val) hasAnyValue = true;
+  });
+
+  updateClearCustomerBtnVisibility();
+
+  try {
+    const storageKey = getStorageKey('customer_info');
+    if (hasAnyValue) {
+      localStorage.setItem(storageKey, JSON.stringify(data));
+    } else {
+      localStorage.removeItem(storageKey);
+    }
+  } catch (e) {
+    console.warn('Não foi possível salvar os dados do cliente:', e);
+  }
+}
+
+function loadCustomerInfo() {
+  try {
+    const raw = localStorage.getItem(getStorageKey('customer_info'));
+    if (raw) {
+      const saved = JSON.parse(raw);
+      if (saved && typeof saved === 'object') {
+        CUSTOMER_FIELD_MAP.forEach(({ key, id }) => {
+          const el = $(`#${id}`);
+          if (el && typeof saved[key] === 'string') {
+            el.value = saved[key];
+          }
+        });
+      }
+    }
+  } catch (e) {
+    console.warn('Erro ao carregar dados salvos do cliente:', e);
+  }
+  updateClearCustomerBtnVisibility();
+}
+
+function clearCustomerInfo() {
+  CUSTOMER_FIELD_MAP.forEach(({ id }) => {
+    const el = $(`#${id}`);
+    if (el) {
+      el.value = '';
+      el.classList.remove('error');
+    }
+  });
+
+  try {
+    localStorage.removeItem(getStorageKey('customer_info'));
+  } catch (e) {
+    console.warn('Erro ao limpar dados salvos do cliente:', e);
+  }
+
+  updateClearCustomerBtnVisibility();
+  showToast('Dados de entrega limpos!');
 }
 
 function resetOrderState() {
@@ -1248,8 +1331,8 @@ function resetOrderState() {
 
   $$('.checkout__field input, .checkout__field select').forEach((el) => el.classList.remove('error'));
 
-  const fieldIds = ['checkoutName', 'checkoutAddress', 'checkoutSetor', 'checkoutReference', 'checkoutPayment', 'checkoutChangeInput'];
-  fieldIds.forEach((id) => {
+  const transientFieldIds = ['checkoutPayment', 'checkoutChangeInput'];
+  transientFieldIds.forEach((id) => {
     const el = $(`#${id}`);
     if (el) el.value = '';
   });
@@ -1405,6 +1488,19 @@ function setupEventListeners() {
   const changeInput = $('#checkoutChangeInput');
   if (changeInput) {
     changeInput.addEventListener('input', updateChangeCalculation);
+  }
+
+  // Persist customer info inputs
+  CUSTOMER_FIELD_MAP.forEach(({ id }) => {
+    const el = $(`#${id}`);
+    if (el) {
+      el.addEventListener('input', saveCustomerInfo);
+    }
+  });
+
+  const clearCustomerBtn = $('#clearCustomerInfoBtn');
+  if (clearCustomerBtn) {
+    clearCustomerBtn.addEventListener('click', clearCustomerInfo);
   }
 
   // Pix copy
