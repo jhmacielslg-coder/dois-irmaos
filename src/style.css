@@ -2153,3 +2153,100 @@ ul {
     height: 52px;
   }
 }
+
+/* === ORDER SUCCESS MODAL === */
+.order-success-overlay {
+  align-items: center;
+  padding: 20px;
+  z-index: 260;
+}
+
+.order-success-modal {
+  max-width: 420px;
+  border-radius: var(--radius-xl);
+  transform: scale(0.92) translateY(16px);
+  box-shadow: var(--shadow-xl);
+}
+
+.order-success-overlay.open .order-success-modal {
+  transform: scale(1) translateY(0);
+}
+
+.order-success-modal__close {
+  background: var(--gray-100);
+  color: var(--gray-600);
+}
+
+.order-success-modal__close:hover {
+  background: var(--gray-200);
+  color: var(--gray-900);
+}
+
+.order-success-modal__body {
+  padding: 36px 28px 28px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.order-success-modal__icon {
+  width: 72px;
+  height: 72px;
+  border-radius: var(--radius-full);
+  background: #dcfce7;
+  color: #16a34a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+  box-shadow: 0 0 0 8px #f0fdf4;
+}
+
+.order-success-modal__brand {
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--primary);
+  margin-bottom: 6px;
+}
+
+.order-success-modal__title {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: var(--gray-900);
+  line-height: 1.25;
+  margin-bottom: 12px;
+}
+
+.order-success-modal__text {
+  font-size: 0.95rem;
+  color: var(--gray-600);
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.order-success-modal__btn {
+  width: 100%;
+  padding: 14px 20px;
+  border-radius: var(--radius-md);
+  background: var(--primary);
+  color: var(--white);
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 700;
+  transition: background var(--transition-fast), transform var(--transition-fast), box-shadow var(--transition-fast);
+  box-shadow: 0 4px 14px var(--primary-glow);
+}
+
+.order-success-modal__btn:hover {
+  background: var(--primary-dark);
+  transform: translateY(-1px);
+}
+
+.order-success-modal__btn:active {
+  transform: translateY(0);
+}

@@ -342,6 +342,26 @@
     </div>
   </aside>
 
+  <!-- ORDER SUCCESS MODAL -->
+  <div class="modal-overlay order-success-overlay" id="orderSuccessModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="orderSuccessTitle">
+    <div class="modal order-success-modal">
+      <button type="button" class="modal__close order-success-modal__close" id="orderSuccessClose" aria-label="Fechar aviso">✕</button>
+      <div class="order-success-modal__body">
+        <div class="order-success-modal__icon" aria-hidden="true">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <span class="order-success-modal__brand" id="orderSuccessBrand">Dois Irmãos</span>
+        <h2 class="order-success-modal__title" id="orderSuccessTitle">Pedido pronto no WhatsApp!</h2>
+        <p class="order-success-modal__text">
+          Obrigado pela preferência! Finalize o envio da mensagem no WhatsApp para começarmos o preparo. Esperamos você em breve!
+        </p>
+        <button type="button" class="order-success-modal__btn" id="orderSuccessBackBtn">
+          Voltar ao Cardápio
+        </button>
+      </div>
+    </div>
+  </div>
+
   <!-- TOAST NOTIFICATION -->
   <div class="toast" id="toast">
     <span class="toast__icon">✓</span>

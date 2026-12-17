@@ -1238,6 +1238,76 @@ function submitOrder() {
   const encoded = encodeURIComponent(msg);
   const url = `https://wa.me/${DATA.config.whatsapp}?text=${encoded}`;
   window.open(url, '_blank');
+
+  resetOrderState();
+  openOrderSuccessModal();
+}
+
+function resetOrderState() {
+  cart = [];
+
+  $$('.checkout__field input, .checkout__field select').forEach((el) => el.classList.remove('error'));
+
+  const fieldIds = ['checkoutName', 'checkoutAddress', 'checkoutSetor', 'checkoutReference', 'checkoutPayment', 'checkoutChangeInput'];
+  fieldIds.forEach((id) => {
+    const el = $(`#${id}`);
+    if (el) el.value = '';
+  });
+
+  const pixBox = $('#pixBox');
+  if (pixBox) pixBox.style.display = 'none';
+
+  const changeBox = $('#changeBox');
+  if (changeBox) changeBox.style.display = 'none';
+
+  const changeFeedback = $('#changeFeedback');
+  if (changeFeedback) {
+    changeFeedback.innerHTML = `<span class="feedback--info">Se não precisar de troco, deixe em branco.</span>`;
+  }
+
+  const searchInput = $('#searchInput');
+  const searchClear = $('#searchClear');
+  const hadSearch = Boolean(searchInput && searchInput.value);
+  if (hadSearch) {
+    searchInput.value = '';
+    if (searchClear) searchClear.style.display = 'none';
+  }
+
+  const hadFilter = activeCategory !== 'all';
+  if (hadFilter) {
+    activeCategory = 'all';
+    $$('.category-chip').forEach((c) => {
+      c.classList.toggle('active', c.dataset.category === 'all');
+    });
+  }
+
+  if (hadSearch || hadFilter) {
+    renderProducts('');
+  }
+
+  setDeliveryType('entrega');
+  closeCart();
+}
+
+function openOrderSuccessModal() {
+  const modal = $('#orderSuccessModal');
+  if (!modal) return;
+  const brand = $('#orderSuccessBrand');
+  if (brand && DATA.config && DATA.config.storeName) {
+    brand.textContent = DATA.config.storeName;
+  }
+  modal.classList.add('open');
+  modal.setAttribute('aria-hidden', 'false');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeOrderSuccessModal() {
+  const modal = $('#orderSuccessModal');
+  if (!modal) return;
+  modal.classList.remove('open');
+  modal.setAttribute('aria-hidden', 'true');
+  document.body.style.overflow = '';
+  window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
 // === EVENT LISTENERS ===
@@ -1361,10 +1431,23 @@ function setupEventListeners() {
   // Checkout submit
   $('#checkoutSubmitBtn').addEventListener('click', submitOrder);
 
+  // Order success modal
+  const orderSuccessModal = $('#orderSuccessModal');
+  const orderSuccessClose = $('#orderSuccessClose');
+  const orderSuccessBackBtn = $('#orderSuccessBackBtn');
+  if (orderSuccessClose) orderSuccessClose.addEventListener('click', closeOrderSuccessModal);
+  if (orderSuccessBackBtn) orderSuccessBackBtn.addEventListener('click', closeOrderSuccessModal);
+  if (orderSuccessModal) {
+    orderSuccessModal.addEventListener('click', (e) => {
+      if (e.target === orderSuccessModal) closeOrderSuccessModal();
+    });
+  }
+
   // Keyboard: Escape
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {
-      if ($('#productModal').classList.contains('open')) closeProductModal();
+      if ($('#orderSuccessModal') && $('#orderSuccessModal').classList.contains('open')) closeOrderSuccessModal();
+      else if ($('#productModal').classList.contains('open')) closeProductModal();
       else if ($('#cartSidebar').classList.contains('open')) closeCart();
     }
   });
